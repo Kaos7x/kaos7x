@@ -1,4 +1,4 @@
-# Hey, I'm Troy 👋
+# hHey, I'm Troy 👋
 
 💻 Software Engineering student based in South Africa
 
